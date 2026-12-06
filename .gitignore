@@ -6,6 +6,7 @@ build/
 *.zip
 *.log
 dist/
+node_modules/
 local.properties
 # device captures (logs can contain session data)
 tools/captures/
