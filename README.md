@@ -42,6 +42,23 @@ Orpheon is a music player for Android that you install yourself. It needs no acc
 
 ## Get started
 
+### Web & iPhone (GitHub Pages PWA)
+
+You can run Orpheon directly in any browser or install it on your **iPhone Home Screen** via GitHub Pages:
+
+1. Enable GitHub Pages in your repository under **Settings → Pages → Source: GitHub Actions**.
+2. Push to `main`/`master` (or trigger **Deploy Web App to GitHub Pages** in the Actions tab).
+3. Open your `https://<username>.github.io/<repo>/` URL in Safari on iPhone, tap **Share → Add to Home Screen**, and launch Orpheon full-screen with Lock Screen controls, Live Radio, public catalog search, synced LRCLIB lyrics, 10-band equalizer, extensions, and offline local audio files.
+
+To run the web app locally:
+
+```bash
+npm install
+npm run dev
+```
+
+### Android APK
+
 1. Download the APK from the [Orpheon 1.0.0 release](https://github.com/kota-zo/Orpheon/releases/tag/v1.0.0) and open it (Android 10 or later). Android asks once to allow installs from your browser or file manager.
 2. Tap **Get started**, and choose a music account or none.
 3. Pick the sound quality, allow what you want (notifications, Bluetooth, local files…), and you are in.

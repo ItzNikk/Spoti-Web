@@ -1,0 +1,5 @@
+{
+  "name": "Orpheon Web",
+  "description": "Orpheon (formerly Myspoti) web & iPhone PWA music player — public catalogs, Live Radio, synced lyrics, 10-band equalizer, local audio files, and extensions, deployable to GitHub Pages (GPL-3.0).",
+  "requestFramePermissions": []
+}
